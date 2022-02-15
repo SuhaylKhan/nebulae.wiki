@@ -1,0 +1,1 @@
+![Database Schema](https://github.com/SuhaylKhan/nebulae/blob/main/wiki-images/nebulae-db-schema.png)
