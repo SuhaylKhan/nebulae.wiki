@@ -19,7 +19,7 @@
 |-------------|-------------|------------------|
 | id          | INTEGER     | PK, NOT NULL     |
 | admin_id    | INTEGER     | NOT NULL, FK     |
-| name        | VARCHAR(50) | NOT NULL, UNIQUE |
+| name        | VARCHAR(50) | NOT NULL         |
 | created_at  | TIMESTAMP   | NOT NULL         |
 | updated_at  | TIMESTAMP   | NOT NULL         |
 
