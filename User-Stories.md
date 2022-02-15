@@ -90,3 +90,69 @@
     - I would like the website to render a confirmation upon clicking a `delete` button
     - I would like the website to delete my Planet upon clicking `yes` on the confirmation
       - So that I can delete my Planets only when I want to
+
+# Live Chat
+
+## Posting Messages
+
+- As an authorized user, I would like to be able to post messages within Planets that I have created or joined
+  - When I am on the `/planets/:id` page:
+    - I would like to be able to enter a message in a clearly laid out text area
+    - I would like my message to be posted in real-time upon successful submission of my message
+      - So that I can chat with other users within the same Planet
+
+## Viewing Messages
+
+- As an authorized user, I would like to be able to view messages other users and I have posted
+  - When I am on the `/planets/:id` page:
+    - I would like to be able to see messages other users and I have posted and are posting in real-time
+      - So that I can chat with other users within the same Planet
+
+## Updating Messages
+
+- As an authorized user, I would like to be able to edit messages that I have posted
+  - When I am on the `/planets/:id` page:
+    - I would like to edit the content of messages I have posted upon clicking an intuitive `edit` button
+    - I would like the website to update the content of my message in real-time upon successful submission of the edit message form
+      - So that I can easily alter the content of messages I have posted
+
+## Deleting Messages
+
+- As an authorized user, I would like to be able to delete messages that I have posted
+  - When I am on the `/planets/:id` page:
+    - I would like to delete messages that I have posted upon clicking an intuitive `delete` button
+    - I would like the website to delete my message in real-time upon clicking a `delete` button
+      - So that I can delete messages I have posted
+
+# Direct Messaging
+
+## Posting Direct Messages
+
+- As an authorized user, I would like to be able to send direct messages to another user that I share a Solar System with
+  - When I am on the `/direct-channels/:id` page:
+    - I would like to be able to enter a direct message in a clearly laid out text area
+    - I would like my direct message to be posted in real-time upon successful submission of my direct message
+      - So that I can chat with a specific user in real-time
+
+## Viewing Messages
+
+- As an authorized user, I would like to be able to view direct messages another user and I have sent to one another
+  - When I am on the `/direct-channels/:id` page:
+    - I would like to be able to see direct messages another user and I have posted and are posting in real-time
+      - So that I can chat with a specific user in real-time
+
+## Updating Messages
+
+- As an authorized user, I would like to be able to edit direct messages that I have posted
+  - When I am on the `/direct-channels/:id` page:
+    - I would like to edit the content of direct messages I have posted upon clicking an intuitive `edit` button
+    - I would like the website to update the content of my direct message in real-time upon successful submission of the edit direct message form
+      - So that I can easily alter the content of direct messages I have posted
+
+## Deleting Messages
+
+- As an authorized user, I would like to be able to delete direct messages that I have posted
+  - When I am on the `/direct-channels/:id` page:
+    - I would like to delete direct messages that I have posted upon clicking an intuitive `delete` button
+    - I would like the website to delete my direct message in real-time upon clicking a `delete` button
+      - So that I can delete direct messages I have posted
