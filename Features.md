@@ -24,3 +24,4 @@ This page lists all current and future features for Nebulae.
 # Direct Messaging
 
 - Users can send private messages directly to other users of Solar Systems both users are a part of
+- Users can edit / delete private messages that they have sent
