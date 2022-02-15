@@ -29,10 +29,9 @@
 
 - As an authorized user, I would like to create new Solar System via a clearly labelled button
   - When I am on any page:
-    - I would like the website to redirect me to the `/create-solar-system` page upon clicking the create Solar System button
-    - I would like to enter a name for my new Solar System in a clearly labelled form
+    - I would like to enter a name for my new Solar System in a clearly laid out form
     - I would like the website to redirect me to my new Solar System upon successful submission of the create Solar System form
-      - So that I can invite and message other users via my Solar System
+      - So that I can invite other users to join my Solar System
 
 ## Viewing Solar Systems
 
@@ -40,9 +39,9 @@
   - When I am on any page:
     - I would like to be able to see a list of all the Solar Systems I have created or joined 
     - I would like the website to redirect me to the `/solar-systems/:id` page upon clicking on a Solar System I have created or joined
-      - So that I can message other users that also have access to a particular Solar System
+      - So that I can access the details of all Solar Systems I have created or joined
 
-## Editing Solar Systems
+## Updating Solar Systems
 
 - As an authorized user, I would like to be able to edit Solar Systems that I have created
   - When I am on the `/solar-systems/:id/edit` page:
@@ -57,3 +56,37 @@
     - I would like the website to render a confirmation upon clicking a `delete` button
     - I would like the website to delete my Solar System upon clicking `yes` on the confirmation
       - So that I can delete my Solar Systems only when I want to
+
+# Planets (Channels)
+
+## Creating Planets
+
+- As an authorized user, I would like to be able to create Planets within Solar Systems that I have created
+  - When I am on the `/solar-systems/:id` page:
+    - I would like to enter a name and description for my new Planet in a clearly laid out form
+    - I would like the website to redirect me to my new Planet upon successful submission of the create Planet form
+      - So that I can message other users that have joined the Solar System
+
+## Viewing Planets
+
+- As an authorized user, I would like to be able to view all of the Planets within a Solar System I have created or joined
+  - When I am on any page within a Solar System:
+    - I would like to be able to see a list of all the Planets a particular Solar System contains
+    - I would like the website to redirect me to the `/planets/:id` page upon clicking on a Planet within a Solar System I have created or joined
+      - So that I can message other users within Solar Systems I have created or joined
+
+## Updating Planets
+
+- As an unauthorized user, I would like to be able to edit Planets that I have created
+  - When I am on the `/planets/:id/edit` page:
+    - I would like to edit all details of my Planet via a clearly laid out form
+    - I would like the website to update the edited details of my Planet upon successful submission of the edit Planet form
+      - So that I can easily alter the details of Planets I have created
+
+## Deleting Planets
+
+- As an unauthorized user, I would like to be able to delete Planets that I have created
+  - When I am on the `/planets/:id/edit` page:
+    - I would like the website to render a confirmation upon clicking a `delete` button
+    - I would like the website to delete my Planet upon clicking `yes` on the confirmation
+      - So that I can delete my Planets only when I want to
