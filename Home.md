@@ -1,3 +1,7 @@
-Welcome to the nebulae wiki!
+### Welcome to the nebulae wiki!
 
 Nebulae is an app based on Discord where users can create servers and live chat with others within those servers.
+
+# [Features](https://github.com/SuhaylKhan/nebulae/wiki/Features)
+
+All current and planned features of Nebulae
