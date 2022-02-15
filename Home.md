@@ -10,3 +10,6 @@ The database schema used for Nebulae
 
 All current and planned features of Nebulae
 
+# [User Stories](https://github.com/SuhaylKhan/nebulae/wiki/User-Stories)
+
+User stories for Nebulae
